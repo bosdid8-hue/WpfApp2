@@ -1,0 +1,38 @@
+﻿<Window x:Class="WpfApp2.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp2"
+        mc:Ignorable="d"
+        Title="LoginWindow" Height="450" Width="800">
+    <Grid Background="#F5F7FA" Margin="20">
+        <StackPanel VerticalAlignment="Center">
+            <TextBlock Text="GroupX Gaming" FontSize="28" FontWeight="Bold" 
+                       Foreground="#2C3E50" HorizontalAlignment="Center" Margin="0,0,0,30"/>
+
+            <TextBlock Text="Логин:" Margin="0,0,0,5"/>
+            <TextBox x:Name="txtLogin" Height="35" FontSize="14" Padding="8"/>
+
+            <TextBlock Text="Пароль:" Margin="0,15,0,5"/>
+            <PasswordBox x:Name="txtPassword" Height="35" FontSize="14" Padding="8"/>
+
+            <Button Content="Войти" Click="BtnLogin_Click" 
+                    Height="40" Margin="0,25,0,0" FontSize="16"
+                    Background="#3498DB" Foreground="White" FontWeight="Bold"
+                    Cursor="Hand">
+                <Button.Template>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" 
+                                CornerRadius="6" Padding="10">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Button.Template>
+            </Button>
+
+            <TextBlock x:Name="lblError" Foreground="Red" HorizontalAlignment="Center" 
+                       FontSize="12" Margin="0,10,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>
